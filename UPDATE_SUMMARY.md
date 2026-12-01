@@ -5,7 +5,7 @@ Generated on: 2026-12-01 12:36:56 UTC
 - Total unique configurations: 1000
 - Protocol breakdown:
   - vless: 984 configs
-  - trojan: 16 configs
+  - trojan: 16 configs 
   - hy2: 0 configs
   - tuic: 0 configs
 
