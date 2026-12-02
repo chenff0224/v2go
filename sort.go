@@ -74,7 +74,7 @@ func sortConfigs() {
 	configCount := make(map[string]int)
 	duplicateCount := make(map[string]int)
 
-	// 收集去重后的唯一节点供 Clash 转换
+	// 收集去重后的唯一节点供 Clash转换
 	var allUniqueConfigs []string
 
 	fmt.Println("Processing configurations...")
