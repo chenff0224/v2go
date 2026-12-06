@@ -27,68 +27,28 @@ dns:
     - https://dns.google/dns-query
 
 proxies:
-  - name: "v2go - TROJAN - 28"
+  - name: "v2go - TROJAN - 84"
     type: trojan
-    server: 188.114.96.5
-    port: 2083
-    password: "nzrc4ma4087c1ukr"
-    udp: true
-    skip-cert-verify: true
-    servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 40"
-    type: trojan
-    server: 188.114.96.4
-    port: 2083
-    password: "nzrc4ma4087c1ukr"
-    udp: true
-    skip-cert-verify: true
-    servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 48"
-    type: trojan
-    server: 188.114.96.1
-    port: 2083
-    password: "nzrc4ma4087c1ukr"
-    udp: true
-    skip-cert-verify: true
-    servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 49"
-    type: trojan
-    server: 104.18.154.96
-    port: 2083
-    password: "nzrc4ma4087c1ukr"
-    udp: true
-    skip-cert-verify: true
-    servername: dl2.rahetejarat.com
-  - name: "v2go - 🇯🇵 JP - TROJAN - 360"
-    type: trojan
-    server: kuame.missionsec.us
+    server: 188.114.97.0
     port: 443
-    password: "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"
+    password: "e7TTceggMwUMg+aFN:F4"
     udp: true
     skip-cert-verify: true
-    servername: kuame.missionsec.us
+    servername: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
 
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ⚡ 自动测速
-      - "v2go - TROJAN - 28"
-      - "v2go - TROJAN - 40"
-      - "v2go - TROJAN - 48"
-      - "v2go - TROJAN - 49"
-      - "v2go - 🇯🇵 JP - TROJAN - 360"
+      - "v2go - TROJAN - 84"
   - name: ⚡ 自动测速
     type: url-test
     url: http://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "v2go - TROJAN - 28"
-      - "v2go - TROJAN - 40"
-      - "v2go - TROJAN - 48"
-      - "v2go - TROJAN - 49"
-      - "v2go - 🇯🇵 JP - TROJAN - 360"
+      - "v2go - TROJAN - 84"
 
 rules:
   - DOMAIN-SUFFIX,google.com,🚀 节点选择
