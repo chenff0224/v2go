@@ -1,17 +1,17 @@
 # V2Ray Config Update Summary
-Generated on: 2026-12-07 01:45:38 UTC
+Generated on: 2026-12-07 10:59:40 UTC
 
 ## Configuration Statistics
 - Total unique configurations: 1000
 - Protocol breakdown:
-  - vless: 970 configs
-  - trojan: 30 configs
+  - vless: 842 configs
+  - trojan: 158 configs
   - hy2: 0 configs
   - tuic: 0 configs
 
 ## Performance
-- Processing time: 23.30 seconds
-- Duplicate removal: 98.7% reduction (from 77875 to 1000)
+- Processing time: 22.47 seconds
+- Duplicate removal: 98.8% reduction (from 86314 to 1000)
 
 ## ⚠️ Failed Links (404 or Errors)
 The following sources could not be reached or returned no data:
