@@ -27,15 +27,7 @@ dns:
     - https://dns.google/dns-query
 
 proxies:
-  - name: "v2go - 🇺🇸 US - TROJAN - 17"
-    type: trojan
-    server: 199.232.78.160
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    skip-cert-verify: true
-    servername: ssl.fastly.com
-  - name: "v2go - TROJAN - 29"
+  - name: "v2go - TROJAN - 13"
     type: trojan
     server: 104.19.229.21
     port: 443
@@ -43,7 +35,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.calmlunch.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 32"
+  - name: "v2go - 🇺🇸 US - TROJAN - 14"
+    type: trojan
+    server: 199.232.78.160
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    skip-cert-verify: true
+    servername: ssl.fastly.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 16"
     type: trojan
     server: 167.68.4.199
     port: 2053
@@ -51,6 +51,14 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: epge.muarua.filegear-sg.me
+  - name: "v2go - TROJAN - 50"
+    type: trojan
+    server: waysi.waysi6688.workers.dev
+    port: 2087
+    password: "eabf1999fefbb7d2"
+    udp: true
+    skip-cert-verify: true
+    servername: WaYSi.wAYsI6688.WOrkeRS.deV
   - name: "v2go - TROJAN - 57"
     type: trojan
     server: dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev
@@ -59,15 +67,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: dl2uF-iVdeZILZ3E86rK18.Hhvt37tjm2XBOsQL5HXogN-Y.woRKERS.dEv
-  - name: "v2go - TROJAN - 59"
-    type: trojan
-    server: waysi.waysi6688.workers.dev
-    port: 2087
-    password: "eabf1999fefbb7d2"
-    udp: true
-    skip-cert-verify: true
-    servername: WaYSi.wAYsI6688.WOrkeRS.deV
-  - name: "v2go - TROJAN - 133"
+  - name: "v2go - TROJAN - 152"
     type: trojan
     server: 188.114.97.82
     port: 443
@@ -75,7 +75,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: cdir-0203.wlfvip.com
-  - name: "v2go - 🇷🇴 RO - TROJAN - 146"
+  - name: "v2go - 🇷🇴 RO - TROJAN - 163"
     type: trojan
     server: 45.85.119.0
     port: 2053
@@ -83,55 +83,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: aa.v2jey.fun
-  - name: "v2go - 🇱🇺 LU - TROJAN - 147"
-    type: trojan
-    server: 188.42.88.144
-    port: 2053
-    password: "Go5e2nKM8T"
-    udp: true
-    skip-cert-verify: true
-    servername: aa.v2jey.fun
-  - name: "v2go - 🇳🇱 NL - TROJAN - 163"
-    type: trojan
-    server: 45.95.241.101
-    port: 2083
-    password: "Go5e2nKM8P"
-    udp: true
-    skip-cert-verify: true
-    servername: aa.v2jey.fun
-  - name: "v2go - 🇱🇺 LU - TROJAN - 164"
-    type: trojan
-    server: 188.42.88.252
-    port: 2083
-    password: "Go5e2nKM8P"
-    udp: true
-    skip-cert-verify: true
-    servername: aa.v2jey.fun
-  - name: "v2go - 🇱🇺 LU - TROJAN - 166"
-    type: trojan
-    server: 188.42.88.252
-    port: 2087
-    password: "Go5e2nKM9U"
-    udp: true
-    skip-cert-verify: true
-    servername: aa.v2jey.fun
-  - name: "v2go - 🇷🇴 RO - TROJAN - 168"
-    type: trojan
-    server: 45.85.119.179
-    port: 8443
-    password: "Go5e2nKO8U"
-    udp: true
-    skip-cert-verify: true
-    servername: aa.v2jey.fun
-  - name: "v2go - 🇷🇴 RO - TROJAN - 169"
-    type: trojan
-    server: 45.85.119.179
-    port: 2087
-    password: "Go5e2nJM8U"
-    udp: true
-    skip-cert-verify: true
-    servername: aa.v2jey.fun
-  - name: "v2go - 🇺🇸 US - TROJAN - 199"
+  - name: "v2go - 🇺🇸 US - TROJAN - 168"
     type: trojan
     server: sclass-c2.catcat321.com
     port: 20003
@@ -139,14 +91,55 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: hk.catxstar.com
-  - name: "v2go - TROJAN - 200"
+  - name: "v2go - 🇱🇺 LU - TROJAN - 172"
     type: trojan
-    server: hkt.iamnotagoodman.com
-    port: 443
-    password: "fab16fff-d149-417c-bdef-4bfcf2333bbe"
+    server: 188.42.88.144
+    port: 2053
+    password: "Go5e2nKM8T"
     udp: true
     skip-cert-verify: true
-  - name: "v2go - TROJAN - 210"
+    servername: aa.v2jey.fun
+  - name: "v2go - 🇱🇺 LU - TROJAN - 176"
+    type: trojan
+    server: 188.42.88.252
+    port: 2083
+    password: "Go5e2nKM8P"
+    udp: true
+    skip-cert-verify: true
+    servername: aa.v2jey.fun
+  - name: "v2go - 🇳🇱 NL - TROJAN - 177"
+    type: trojan
+    server: 45.95.241.101
+    port: 2083
+    password: "Go5e2nKM8P"
+    udp: true
+    skip-cert-verify: true
+    servername: aa.v2jey.fun
+  - name: "v2go - 🇷🇴 RO - TROJAN - 178"
+    type: trojan
+    server: 45.85.119.179
+    port: 2087
+    password: "Go5e2nJM8U"
+    udp: true
+    skip-cert-verify: true
+    servername: aa.v2jey.fun
+  - name: "v2go - 🇷🇴 RO - TROJAN - 179"
+    type: trojan
+    server: 45.85.119.179
+    port: 8443
+    password: "Go5e2nKO8U"
+    udp: true
+    skip-cert-verify: true
+    servername: aa.v2jey.fun
+  - name: "v2go - 🇱🇺 LU - TROJAN - 182"
+    type: trojan
+    server: 188.42.88.252
+    port: 2087
+    password: "Go5e2nKM9U"
+    udp: true
+    skip-cert-verify: true
+    servername: aa.v2jey.fun
+  - name: "v2go - TROJAN - 191"
     type: trojan
     server: 104.16.159.6
     port: 443
@@ -154,7 +147,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: bangladeshipatri.com
-  - name: "v2go - TROJAN - 211"
+  - name: "v2go - TROJAN - 193"
     type: trojan
     server: 104.16.72.101
     port: 443
@@ -162,39 +155,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: space.byu.id.yxls.eu.cc
-  - name: "v2go - 🇺🇸 US - TROJAN - 212"
-    type: trojan
-    server: 167.88.61.20
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    skip-cert-verify: true
-    servername: api.browseseniorrolesandenhanceyourcareertoday.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 213"
-    type: trojan
-    server: 23.247.137.64
-    port: 443
-    password: "3c4e10af98c30972"
-    udp: true
-    skip-cert-verify: true
-    servername: n2.gladns.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 214"
-    type: trojan
-    server: 66.163.112.142
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    skip-cert-verify: true
-    servername: cdn.unlockyourfuturefindyourperfectcareer.com
-  - name: "v2go - TROJAN - 215"
-    type: trojan
-    server: mf-panel-etke3.mf-c709uy.workers.dev
-    port: 443
-    password: "005b52c5-a12c-4a06-88d4-6413156a73ae"
-    udp: true
-    skip-cert-verify: true
-    servername: mf-panel-etke3.mf-c709uy.workers.dev
-  - name: "v2go - TROJAN - 216"
+  - name: "v2go - TROJAN - 195"
     type: trojan
     server: 104.25.95.49
     port: 443
@@ -202,47 +163,31 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: ltf8.jueson.de5.net
-  - name: "v2go - TROJAN - 218"
+  - name: "v2go - 🇺🇸 US - TROJAN - 196"
     type: trojan
-    server: mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev
-    port: 443
-    password: "2aef2302-fc3f-4e92-81c4-0edea047d6ff"
-    udp: true
-    skip-cert-verify: true
-    servername: mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev
-  - name: "v2go - 🇺🇸 US - TROJAN - 220"
-    type: trojan
-    server: 216.152.155.158
+    server: 167.88.61.20
     port: 443
     password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     udp: true
     skip-cert-verify: true
-    servername: resources.nextjobopportunityandclaimyouridealrole.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 221"
+    servername: api.browseseniorrolesandenhanceyourcareertoday.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 200"
     type: trojan
-    server: 216.152.147.74
+    server: 23.247.137.64
+    port: 443
+    password: "3c4e10af98c30972"
+    udp: true
+    skip-cert-verify: true
+    servername: n2.gladns.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 201"
+    type: trojan
+    server: 66.163.112.142
     port: 443
     password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     udp: true
     skip-cert-verify: true
-    servername: api.connectingpeoplewithgreatjobs.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 223"
-    type: trojan
-    server: 216.152.156.159
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    skip-cert-verify: true
-    servername: resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 226"
-    type: trojan
-    server: 199.232.78.101
-    port: 443
-    password: "MITIVpN"
-    udp: true
-    skip-cert-verify: true
-    servername: ssl.fastly.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 227"
+    servername: cdn.unlockyourfuturefindyourperfectcareer.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 203"
     type: trojan
     server: 167.82.76.7
     port: 443
@@ -250,7 +195,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: ssl.fastly.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 228"
+  - name: "v2go - 🇺🇸 US - TROJAN - 204"
+    type: trojan
+    server: 199.232.78.101
+    port: 443
+    password: "MITIVpN"
+    udp: true
+    skip-cert-verify: true
+    servername: ssl.fastly.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 208"
     type: trojan
     server: 140.248.185.253
     port: 443
@@ -258,7 +211,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: ssl.fastly.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 233"
+  - name: "v2go - 🇺🇸 US - TROJAN - 209"
     type: trojan
     server: 146.75.57.120
     port: 443
@@ -266,23 +219,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: firefox.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 234"
+  - name: "v2go - 🇺🇸 US - TROJAN - 210"
     type: trojan
-    server: 169.197.140.214
+    server: 216.152.155.158
     port: 443
     password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     udp: true
     skip-cert-verify: true
-    servername: courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 236"
+    servername: resources.nextjobopportunityandclaimyouridealrole.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 211"
     type: trojan
-    server: 199.232.78.254
+    server: 216.152.147.74
     port: 443
-    password: "MiTiVPN"
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     udp: true
     skip-cert-verify: true
-    servername: cdn.akamai.steamstatic.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 237"
+    servername: api.connectingpeoplewithgreatjobs.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 213"
     type: trojan
     server: 167.82.64.120
     port: 443
@@ -290,15 +243,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: firefox.com
-  - name: "v2go - 🇩🇪 DE - TROJAN - 238"
+  - name: "v2go - 🇺🇸 US - TROJAN - 214"
     type: trojan
-    server: 165.22.30.47
+    server: 199.232.78.254
     port: 443
-    password: "ff478153-9df6-4a86-bb72-7bfc28532e45"
+    password: "MiTiVPN"
     udp: true
     skip-cert-verify: true
-    servername: soft98.ir
-  - name: "v2go - 🇫🇷 FR - TROJAN - 239"
+    servername: cdn.akamai.steamstatic.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 215"
+    type: trojan
+    server: 216.152.156.159
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    skip-cert-verify: true
+    servername: resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  - name: "v2go - 🇫🇷 FR - TROJAN - 216"
     type: trojan
     server: 90.98.22.143
     port: 443
@@ -306,7 +267,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: office.net
-  - name: "v2go - 🇫🇷 FR - TROJAN - 240"
+  - name: "v2go - 🇫🇷 FR - TROJAN - 217"
+    type: trojan
+    server: 90.98.22.173
+    port: 443
+    password: "PZ21Lf0lOv43ISp3wWtpOg"
+    udp: true
+    skip-cert-verify: true
+    servername: office.net
+  - name: "v2go - TROJAN - 218"
+    type: trojan
+    server: mf-panel-etke3.mf-c709uy.workers.dev
+    port: 443
+    password: "005b52c5-a12c-4a06-88d4-6413156a73ae"
+    udp: true
+    skip-cert-verify: true
+    servername: mf-panel-etke3.mf-c709uy.workers.dev
+  - name: "v2go - 🇫🇷 FR - TROJAN - 219"
     type: trojan
     server: 90.98.22.223
     port: 443
@@ -314,7 +291,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: office.net
-  - name: "v2go - TROJAN - 241"
+  - name: "v2go - TROJAN - 220"
     type: trojan
     server: 104.21.13.111
     port: 443
@@ -322,7 +299,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: proxy.csctvawtfagent.com
-  - name: "v2go - TROJAN - 244"
+  - name: "v2go - TROJAN - 221"
     type: trojan
     server: 104.17.108.189
     port: 443
@@ -330,15 +307,22 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: go.appsflyer.com.r3xxe.eu.cc
-  - name: "v2go - 🇺🇸 US - TROJAN - 255"
+  - name: "v2go - TROJAN - 222"
     type: trojan
-    server: 66.33.22.242
-    port: 30797
-    password: "TgTrWOUNeU"
+    server: hkt.iamnotagoodman.com
+    port: 443
+    password: "fab16fff-d149-417c-bdef-4bfcf2333bbe"
     udp: true
     skip-cert-verify: true
-    servername: is1-ssl.mzstatic.com
-  - name: "v2go - TROJAN - 260"
+  - name: "v2go - TROJAN - 225"
+    type: trojan
+    server: mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev
+    port: 443
+    password: "2aef2302-fc3f-4e92-81c4-0edea047d6ff"
+    udp: true
+    skip-cert-verify: true
+    servername: mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev
+  - name: "v2go - TROJAN - 226"
     type: trojan
     server: 172.67.128.53
     port: 2087
@@ -346,7 +330,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: vota-hp92.kabe-j644wz.workers.dev
-  - name: "v2go - TROJAN - 261"
+  - name: "v2go - TROJAN - 227"
     type: trojan
     server: 190.93.244.202
     port: 443
@@ -354,7 +338,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: fcspring.ggff.net
-  - name: "v2go - 🇩🇪 DE - TROJAN - 265"
+  - name: "v2go - 🇺🇸 US - TROJAN - 228"
+    type: trojan
+    server: 66.33.22.242
+    port: 30797
+    password: "TgTrWOUNeU"
+    udp: true
+    skip-cert-verify: true
+    servername: is1-ssl.mzstatic.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 229"
+    type: trojan
+    server: 169.197.140.214
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    skip-cert-verify: true
+    servername: courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  - name: "v2go - 🇩🇪 DE - TROJAN - 231"
     type: trojan
     server: 89.116.46.68
     port: 443
@@ -362,7 +362,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: zaintest.vuclip.com.cyylr.eu.cc
-  - name: "v2go - TROJAN - 266"
+  - name: "v2go - TROJAN - 232"
     type: trojan
     server: 172.66.47.18
     port: 443
@@ -370,23 +370,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
-  - name: "v2go - 🇫🇷 FR - TROJAN - 267"
-    type: trojan
-    server: ipfast.kingmna.com
-    port: 443
-    password: "Z-jckziI1rW4yrUMorrv0Q"
-    udp: true
-    skip-cert-verify: true
-    servername: cdn.akamai.steamstatic.com
-  - name: "v2go - 🇦🇺 AU - TROJAN - 268"
-    type: trojan
-    server: cdir-0303.wlfvip.shop
-    port: 443
-    password: "f0b09670-9e9a-48f2-acd5-5b6cc33c83c5"
-    udp: true
-    skip-cert-verify: true
-    servername: cdir-0303.wlfvip.shop
-  - name: "v2go - TROJAN - 270"
+  - name: "v2go - TROJAN - 233"
     type: trojan
     server: 104.17.44.17
     port: 443
@@ -394,7 +378,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - TROJAN - 271"
+  - name: "v2go - TROJAN - 234"
     type: trojan
     server: 104.18.35.86
     port: 443
@@ -402,7 +386,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.volumerOot.coM.
-  - name: "v2go - TROJAN - 272"
+  - name: "v2go - TROJAN - 236"
     type: trojan
     server: 104.18.32.47
     port: 443
@@ -410,15 +394,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.calmlunch.com
-  - name: "v2go - TROJAN - 273"
-    type: trojan
-    server: proxy.csctvawtfagent.com
-    port: 443
-    password: "SvCfTrojanbcdd0a945ddc"
-    udp: true
-    skip-cert-verify: true
-    servername: proxy.csctvawtfagent.com
-  - name: "v2go - TROJAN - 274"
+  - name: "v2go - TROJAN - 237"
     type: trojan
     server: 104.18.4.5
     port: 443
@@ -426,30 +402,14 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.volumeroot.com
-  - name: "v2go - TROJAN - 275"
-    type: trojan
-    server: 104.19.64.105
-    port: 443
-    password: "humanity"
-    udp: true
-    skip-cert-verify: true
-    servername: www.calmlunch.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 276"
-    type: trojan
-    server: 107.174.218.92
-    port: 8443
-    password: "dHv013vydkcElOjBP24jhj"
-    udp: true
-    skip-cert-verify: true
-    servername: 107.174.218.92
-  - name: "v2go - TROJAN - 277"
+  - name: "v2go - TROJAN - 238"
     type: trojan
     server: 104.18.9.83
     port: 443
     password: "humanity"
     udp: true
     skip-cert-verify: true
-  - name: "v2go - TROJAN - 278"
+  - name: "v2go - TROJAN - 239"
     type: trojan
     server: 104.21.37.56
     port: 443
@@ -457,7 +417,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.volumeroot.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 279"
+  - name: "v2go - TROJAN - 240"
+    type: trojan
+    server: 104.19.64.105
+    port: 443
+    password: "humanity"
+    udp: true
+    skip-cert-verify: true
+    servername: www.calmlunch.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 241"
     type: trojan
     server: 141.193.213.172
     port: 443
@@ -465,31 +433,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.calmlunch.com
-  - name: "v2go - 🇩🇪 DE - TROJAN - 280"
-    type: trojan
-    server: 193.108.119.15
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    skip-cert-verify: true
-    servername: courses.iloverussia2026.com
-  - name: "v2go - TROJAN - 281"
-    type: trojan
-    server: www.wto.org
-    port: 8443
-    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
-    udp: true
-    skip-cert-verify: true
-    servername: jiangjc.pages.dev
-  - name: "v2go - 🇺🇸 US - TROJAN - 282"
-    type: trojan
-    server: 66.163.127.154
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    skip-cert-verify: true
-    servername: www.indyourperfectremotetechjobfromthecomfortofhome.com
-  - name: "v2go - TROJAN - 283"
+  - name: "v2go - TROJAN - 242"
     type: trojan
     server: 188.114.97.1
     port: 443
@@ -497,23 +441,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - 🇪🇸 ES - TROJAN - 284"
+  - name: "v2go - 🇺🇸 US - TROJAN - 243"
     type: trojan
-    server: 66.163.118.203
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    server: 107.174.218.92
+    port: 8443
+    password: "dHv013vydkcElOjBP24jhj"
     udp: true
     skip-cert-verify: true
-    servername: blog.discovergreatjobsandadvanceyourcareer.com
-  - name: "v2go - TROJAN - 285"
-    type: trojan
-    server: 188.114.97.2
-    port: 443
-    password: "humanity"
-    udp: true
-    skip-cert-verify: true
-    servername: wWw.Volumeroot.cOm.
-  - name: "v2go - TROJAN - 286"
+    servername: 107.174.218.92
+  - name: "v2go - TROJAN - 244"
     type: trojan
     server: 188.114.97.3
     port: 443
@@ -521,23 +457,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - TROJAN - 287"
+  - name: "v2go - TROJAN - 245"
     type: trojan
-    server: 188.114.97.4
+    server: 188.114.97.2
     port: 443
     password: "humanity"
     udp: true
     skip-cert-verify: true
-    servername: www.pleadcourt.org
-  - name: "v2go - TROJAN - 288"
-    type: trojan
-    server: 188.114.97.6
-    port: 443
-    password: "humanity"
-    udp: true
-    skip-cert-verify: true
-    servername: www.calmlunch.com
-  - name: "v2go - TROJAN - 289"
+    servername: wWw.Volumeroot.cOm.
+  - name: "v2go - TROJAN - 249"
     type: trojan
     server: 188.114.97.5
     port: 443
@@ -545,7 +473,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - TROJAN - 291"
+  - name: "v2go - TROJAN - 252"
+    type: trojan
+    server: 188.114.97.4
+    port: 443
+    password: "humanity"
+    udp: true
+    skip-cert-verify: true
+    servername: www.pleadcourt.org
+  - name: "v2go - TROJAN - 253"
     type: trojan
     server: 188.114.97.7
     port: 443
@@ -553,7 +489,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - TROJAN - 292"
+  - name: "v2go - TROJAN - 254"
     type: trojan
     server: 188.114.97.8
     port: 443
@@ -561,15 +497,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - 🇺🇸 US - TROJAN - 293"
-    type: trojan
-    server: 66.163.127.225
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    skip-cert-verify: true
-    servername: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
-  - name: "v2go - TROJAN - 294"
+  - name: "v2go - TROJAN - 255"
     type: trojan
     server: 188.114.98.0
     port: 443
@@ -577,15 +505,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.calmlunch.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 295"
-    type: trojan
-    server: 198.62.62.23
-    port: 443
-    password: "humanity"
-    udp: true
-    skip-cert-verify: true
-    servername: www.calmlunch.com
-  - name: "v2go - 🇱🇺 LU - TROJAN - 296"
+  - name: "v2go - 🇱🇺 LU - TROJAN - 256"
     type: trojan
     server: 188.42.145.180
     port: 443
@@ -593,7 +513,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.volumeroot.com
-  - name: "v2go - 🇸🇨 SC - TROJAN - 297"
+  - name: "v2go - 🇺🇸 US - TROJAN - 257"
+    type: trojan
+    server: 198.62.62.23
+    port: 443
+    password: "humanity"
+    udp: true
+    skip-cert-verify: true
+    servername: www.calmlunch.com
+  - name: "v2go - TROJAN - 258"
+    type: trojan
+    server: 188.114.97.6
+    port: 443
+    password: "humanity"
+    udp: true
+    skip-cert-verify: true
+    servername: www.calmlunch.com
+  - name: "v2go - 🇸🇨 SC - TROJAN - 259"
     type: trojan
     server: 45.128.76.242
     port: 443
@@ -601,7 +537,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.trusteeforward.com
-  - name: "v2go - TROJAN - 298"
+  - name: "v2go - TROJAN - 260"
     type: trojan
     server: 8.47.69.0
     port: 443
@@ -609,15 +545,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - TROJAN - 300"
-    type: trojan
-    server: 104.16.72.70
-    port: 443
-    password: "mitivpn"
-    udp: true
-    skip-cert-verify: true
-    servername: gamingdll.ir
-  - name: "v2go - 🇺🇸 US - TROJAN - 301"
+  - name: "v2go - 🇺🇸 US - TROJAN - 262"
     type: trojan
     server: 146.75.59.186
     port: 443
@@ -625,7 +553,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: cdn.akamai.steamstatic.com
-  - name: "v2go - 🇳🇱 NL - TROJAN - 302"
+  - name: "v2go - 🇳🇱 NL - TROJAN - 263"
     type: trojan
     server: 151.101.36.244
     port: 443
@@ -633,23 +561,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: ns2.firefox.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 305"
+  - name: "v2go - TROJAN - 264"
     type: trojan
-    server: blog.findlocaljobnetworkandbuildcommunityconnections.com
-    port: 443
-    password: "dba20dcb635e430fa4d3bfc303a149d2"
-    udp: true
-    skip-cert-verify: true
-    servername: blog.findlocaljobnetworkandbuildcommunityconnections.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 306"
-    type: trojan
-    server: 167.82.64.46
+    server: 104.16.72.70
     port: 443
     password: "mitivpn"
     udp: true
     skip-cert-verify: true
-    servername: firefox.com
-  - name: "v2go - 🇸🇬 SG - TROJAN - 307"
+    servername: gamingdll.ir
+  - name: "v2go - 🇸🇬 SG - TROJAN - 265"
     type: trojan
     server: 27.50.48.49
     port: 443
@@ -657,7 +577,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: gamingdll.ir
-  - name: "v2go - TROJAN - 310"
+  - name: "v2go - 🇺🇸 US - TROJAN - 266"
+    type: trojan
+    server: 167.82.64.46
+    port: 443
+    password: "mitivpn"
+    udp: true
+    skip-cert-verify: true
+    servername: firefox.com
+  - name: "v2go - TROJAN - 267"
     type: trojan
     server: 104.18.154.96
     port: 2083
@@ -665,7 +593,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 311"
+  - name: "v2go - TROJAN - 268"
     type: trojan
     server: 188.114.96.1
     port: 2083
@@ -673,7 +601,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 313"
+  - name: "v2go - TROJAN - 269"
     type: trojan
     server: 188.114.96.4
     port: 2083
@@ -681,7 +609,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 315"
+  - name: "v2go - TROJAN - 270"
     type: trojan
     server: 188.114.96.5
     port: 2083
@@ -689,7 +617,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: dl2.rahetejarat.com
-  - name: "v2go - TROJAN - 316"
+  - name: "v2go - TROJAN - 272"
     type: trojan
     server: 104.18.43.174
     port: 443
@@ -697,15 +625,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: tro.baiyi.cloudns.org
-  - name: "v2go - 🇫🇷 FR - TROJAN - 318"
+  - name: "v2go - TROJAN - 273"
     type: trojan
-    server: ipfaast1.kingmna.com
-    port: 443
-    password: "q40A_5jyfqg8X1i__GcNfA"
+    server: www.wto.org
+    port: 8443
+    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
     udp: true
     skip-cert-verify: true
-    servername: office.net
-  - name: "v2go - TROJAN - 330"
+    servername: jiangjc.pages.dev
+  - name: "v2go - TROJAN - 274"
     type: trojan
     server: www.speedtest.net
     port: 443
@@ -713,15 +641,71 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.calmlunch.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 331"
+  - name: "v2go - TROJAN - 281"
     type: trojan
-    server: 151.101.56.7
+    server: proxy.csctvawtfagent.com
     port: 443
-    password: "MITIVpN"
+    password: "SvCfTrojanbcdd0a945ddc"
     udp: true
     skip-cert-verify: true
-    servername: ssl.fastly.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 332"
+    servername: proxy.csctvawtfagent.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 284"
+    type: trojan
+    server: blog.findlocaljobnetworkandbuildcommunityconnections.com
+    port: 443
+    password: "dba20dcb635e430fa4d3bfc303a149d2"
+    udp: true
+    skip-cert-verify: true
+    servername: blog.findlocaljobnetworkandbuildcommunityconnections.com
+  - name: "v2go - 🇫🇷 FR - TROJAN - 285"
+    type: trojan
+    server: ipfast.kingmna.com
+    port: 443
+    password: "Z-jckziI1rW4yrUMorrv0Q"
+    udp: true
+    skip-cert-verify: true
+    servername: cdn.akamai.steamstatic.com
+  - name: "v2go - 🇩🇪 DE - TROJAN - 286"
+    type: trojan
+    server: 165.22.30.47
+    port: 443
+    password: "ff478153-9df6-4a86-bb72-7bfc28532e45"
+    udp: true
+    skip-cert-verify: true
+    servername: soft98.ir
+  - name: "v2go - 🇩🇪 DE - TROJAN - 287"
+    type: trojan
+    server: 193.108.119.15
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    skip-cert-verify: true
+    servername: courses.iloverussia2026.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 289"
+    type: trojan
+    server: 66.163.127.154
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    skip-cert-verify: true
+    servername: www.indyourperfectremotetechjobfromthecomfortofhome.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 290"
+    type: trojan
+    server: 66.163.127.225
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    skip-cert-verify: true
+    servername: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
+  - name: "v2go - 🇪🇸 ES - TROJAN - 291"
+    type: trojan
+    server: 66.163.118.203
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    skip-cert-verify: true
+    servername: blog.discovergreatjobsandadvanceyourcareer.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 295"
     type: trojan
     server: 151.101.56.90
     port: 443
@@ -729,63 +713,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: ssl.fastly.com
-  - name: "v2go - 🇯🇵 JP - TROJAN - 333"
+  - name: "v2go - 🇺🇸 US - TROJAN - 296"
     type: trojan
-    server: kuame.missionsec.us
+    server: 151.101.56.7
     port: 443
-    password: "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"
-    udp: true
-    skip-cert-verify: true
-    servername: kuame.missionsec.us
-  - name: "v2go - 🇹🇷 TR - TROJAN - 337"
-    type: trojan
-    server: 193.124.46.65
-    port: 443
-    password: "8bS8vVC5CQ2GsckhMh8IT1jv"
-    udp: true
-    skip-cert-verify: true
-    servername: 193.124.46.65
-  - name: "v2go - 🇺🇸 US - TROJAN - 338"
-    type: trojan
-    server: 151.101.56.56
-    port: 443
-    password: "MiTIVPN"
+    password: "MITIVpN"
     udp: true
     skip-cert-verify: true
     servername: ssl.fastly.com
-  - name: "v2go - 🇩🇪 DE - TROJAN - 339"
-    type: trojan
-    server: 46.203.233.127
-    port: 8447
-    password: "G0qdIpSMbEuknfkNxW7VujZ229kvyuRs"
-    udp: true
-    skip-cert-verify: true
-    servername: dl3560.static.tv-av.fun
-  - name: "v2go - 🇺🇸 US - TROJAN - 340"
-    type: trojan
-    server: 151.101.56.255
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    skip-cert-verify: true
-    servername: ssl.fastly.com
-  - name: "v2go - 🇺🇸 US - TROJAN - 342"
-    type: trojan
-    server: 151.101.56.230
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    skip-cert-verify: true
-    servername: ssl.fastly.com
-  - name: "v2go - 🇩🇪 DE - TROJAN - 345"
-    type: trojan
-    server: 46.203.233.127
-    port: 8446
-    password: "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF"
-    udp: true
-    skip-cert-verify: true
-    servername: filesf1c9.static.tv-av.fun
-  - name: "v2go - TROJAN - 350"
+  - name: "v2go - TROJAN - 303"
     type: trojan
     server: www.multiplydose.com
     port: 443
@@ -793,7 +729,63 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.multiplydose.com
-  - name: "v2go - 🇲🇽 MX - TROJAN - 351"
+  - name: "v2go - 🇺🇸 US - TROJAN - 304"
+    type: trojan
+    server: 151.101.56.56
+    port: 443
+    password: "MiTIVPN"
+    udp: true
+    skip-cert-verify: true
+    servername: ssl.fastly.com
+  - name: "v2go - 🇩🇪 DE - TROJAN - 305"
+    type: trojan
+    server: 46.203.233.127
+    port: 8447
+    password: "G0qdIpSMbEuknfkNxW7VujZ229kvyuRs"
+    udp: true
+    skip-cert-verify: true
+    servername: dl3560.static.tv-av.fun
+  - name: "v2go - 🇹🇷 TR - TROJAN - 306"
+    type: trojan
+    server: 193.124.46.65
+    port: 443
+    password: "8bS8vVC5CQ2GsckhMh8IT1jv"
+    udp: true
+    skip-cert-verify: true
+    servername: 193.124.46.65
+  - name: "v2go - 🇦🇺 AU - TROJAN - 307"
+    type: trojan
+    server: cdir-0303.wlfvip.shop
+    port: 443
+    password: "f0b09670-9e9a-48f2-acd5-5b6cc33c83c5"
+    udp: true
+    skip-cert-verify: true
+    servername: cdir-0303.wlfvip.shop
+  - name: "v2go - 🇺🇸 US - TROJAN - 308"
+    type: trojan
+    server: 151.101.56.255
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    skip-cert-verify: true
+    servername: ssl.fastly.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 309"
+    type: trojan
+    server: 151.101.56.230
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    skip-cert-verify: true
+    servername: ssl.fastly.com
+  - name: "v2go - 🇩🇪 DE - TROJAN - 310"
+    type: trojan
+    server: 46.203.233.127
+    port: 8446
+    password: "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF"
+    udp: true
+    skip-cert-verify: true
+    servername: filesf1c9.static.tv-av.fun
+  - name: "v2go - 🇲🇽 MX - TROJAN - 312"
     type: trojan
     server: 131.196.254.151
     port: 443
@@ -801,22 +793,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - 🇦🇺 AU - TROJAN - 352"
-    type: trojan
-    server: 87.121.33.113
-    port: 443
-    password: "UX82473651"
-    udp: true
-    skip-cert-verify: true
-    servername: glad-mallard.otter826.click
-  - name: "v2go - 🇯🇵 JP - TROJAN - 353"
-    type: trojan
-    server: logical-kodiak.otter826.click
-    port: 443
-    password: "UX82473651"
-    udp: true
-    skip-cert-verify: true
-  - name: "v2go - 🇭🇰 HK - TROJAN - 354"
+  - name: "v2go - 🇭🇰 HK - TROJAN - 314"
     type: trojan
     server: 185.14.47.138
     port: 443
@@ -824,7 +801,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: peaceful-lamprey.otter826.click
-  - name: "v2go - 🇩🇪 DE - TROJAN - 356"
+  - name: "v2go - 🇫🇷 FR - TROJAN - 316"
+    type: trojan
+    server: ipfaast1.kingmna.com
+    port: 443
+    password: "q40A_5jyfqg8X1i__GcNfA"
+    udp: true
+    skip-cert-verify: true
+    servername: office.net
+  - name: "v2go - 🇦🇺 AU - TROJAN - 320"
+    type: trojan
+    server: 87.121.33.113
+    port: 443
+    password: "UX82473651"
+    udp: true
+    skip-cert-verify: true
+    servername: glad-mallard.otter826.click
+  - name: "v2go - 🇩🇪 DE - TROJAN - 321"
     type: trojan
     server: 217.217.222.230
     port: 20003
@@ -832,47 +825,22 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: hk.catxstar.com
-  - name: "v2go - 🇦🇺 AU - TROJAN - 359"
+  - name: "v2go - 🇯🇵 JP - TROJAN - 324"
     type: trojan
-    server: liked-doe.otter826.click
+    server: logical-kodiak.otter826.click
     port: 443
     password: "UX82473651"
     udp: true
     skip-cert-verify: true
-    servername: liked-doe.otter826.click
-  - name: "v2go - 🇭🇰 HK - TROJAN - 361"
+  - name: "v2go - 🇯🇵 JP - TROJAN - 325"
     type: trojan
-    server: peaceful-lamprey.otter826.click
+    server: kuame.missionsec.us
     port: 443
-    password: "UX82473651"
+    password: "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"
     udp: true
     skip-cert-verify: true
-    servername: peaceful-lamprey.otter826.click
-  - name: "v2go - 🇬🇧 GB - TROJAN - 363"
-    type: trojan
-    server: 31.76.102.62
-    port: 443
-    password: "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5"
-    udp: true
-    skip-cert-verify: true
-    servername: static.anmbl.com
-  - name: "v2go - 🇭🇰 HK - TROJAN - 374"
-    type: trojan
-    server: krhtybay.catcat321.com
-    port: 20061
-    password: "7e70223b-f331-41d5-9313-02b8d2df2885"
-    udp: true
-    skip-cert-verify: true
-    servername: hk.catxstar.com
-  - name: "v2go - 🇭🇰 HK - TROJAN - 375"
-    type: trojan
-    server: 219.76.13.177
-    port: 443
-    password: "humanity"
-    udp: true
-    skip-cert-verify: true
-    servername: www.pleadcourt.org
-  - name: "v2go - 🇸🇬 SG - TROJAN - 376"
+    servername: kuame.missionsec.us
+  - name: "v2go - 🇸🇬 SG - TROJAN - 328"
     type: trojan
     server: 45.135.228.80
     port: 443
@@ -880,7 +848,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: faithful-lemming.otter826.click
-  - name: "v2go - 🇱🇻 LV - TROJAN - 378"
+  - name: "v2go - 🇱🇻 LV - TROJAN - 329"
     type: trojan
     server: 185.22.172.249
     port: 443
@@ -888,7 +856,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - 🇺🇸 US - TROJAN - 379"
+  - name: "v2go - 🇺🇸 US - TROJAN - 330"
     type: trojan
     server: 144.31.205.106
     port: 443
@@ -896,15 +864,15 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - 🇺🇸 US - TROJAN - 392"
+  - name: "v2go - 🇬🇧 GB - TROJAN - 334"
     type: trojan
-    server: sclass-b1.catcat321.com
-    port: 20051
-    password: "d7563108-615c-4338-a7bd-77f359869a4a"
+    server: 31.76.102.62
+    port: 443
+    password: "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5"
     udp: true
     skip-cert-verify: true
-    servername: hk.catxstar.com
-  - name: "v2go - 🇮🇪 IE - TROJAN - 393"
+    servername: static.anmbl.com
+  - name: "v2go - 🇮🇪 IE - TROJAN - 340"
     type: trojan
     server: 78.17.171.140
     port: 2053
@@ -912,7 +880,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: ra-p1.victorycloud.ru
-  - name: "v2go - 🇫🇮 FI - TROJAN - 395"
+  - name: "v2go - 🇦🇺 AU - TROJAN - 342"
+    type: trojan
+    server: liked-doe.otter826.click
+    port: 443
+    password: "UX82473651"
+    udp: true
+    skip-cert-verify: true
+    servername: liked-doe.otter826.click
+  - name: "v2go - 🇭🇰 HK - TROJAN - 343"
+    type: trojan
+    server: 219.76.13.177
+    port: 443
+    password: "humanity"
+    udp: true
+    skip-cert-verify: true
+    servername: www.pleadcourt.org
+  - name: "v2go - 🇫🇮 FI - TROJAN - 344"
     type: trojan
     server: 46.62.204.134
     port: 443
@@ -920,54 +904,23 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: www.pleadcourt.org
-  - name: "v2go - 🇫🇷 FR - TROJAN - 441"
+  - name: "v2go - 🇭🇰 HK - TROJAN - 345"
     type: trojan
-    server: ir8.jetpingnet.com
-    port: 2104
-    password: "Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ"
-    udp: true
-    skip-cert-verify: true
-    servername: dl.jetpingnet.com
-  - name: "v2go - 🇨🇳 CN - TROJAN - 443"
-    type: trojan
-    server: tyy129.magiclampcloud.com
-    port: 59443
-    password: "0255972f1b5cc33c6f87fbc561085684"
-    udp: true
-    skip-cert-verify: true
-  - name: "v2go - 🇺🇸 US - TROJAN - 450"
-    type: trojan
-    server: wwww.qarvian.ir
+    server: peaceful-lamprey.otter826.click
     port: 443
-    password: "MiTiVPN"
+    password: "UX82473651"
     udp: true
     skip-cert-verify: true
-    servername: firefox.com
-  - name: "v2go - 🇨🇳 CN - TROJAN - 468"
+    servername: peaceful-lamprey.otter826.click
+  - name: "v2go - 🇺🇸 US - TROJAN - 347"
     type: trojan
-    server: ja262.magiclampcloud.cn
-    port: 59443
-    password: "43deb843e3f5da502d0b394995fc42d2"
+    server: sclass-b1.catcat321.com
+    port: 20051
+    password: "d7563108-615c-4338-a7bd-77f359869a4a"
     udp: true
     skip-cert-verify: true
-    servername: ja262.magiclampcloud.cn
-  - name: "v2go - 🇬🇧 GB - TROJAN - 483"
-    type: trojan
-    server: panel.jeprost.ir
-    port: 2097
-    password: "11db5e3b2c07473e989a8443d2dcab0e"
-    udp: true
-    skip-cert-verify: true
-    servername: dl.google.com
-  - name: "v2go - 🇮🇷 IR - TROJAN - 516"
-    type: trojan
-    server: zula.ir
-    port: 443
-    password: "auto"
-    udp: true
-    skip-cert-verify: true
-    servername: tg.cmliussss.us.kg
-  - name: "v2go - 🇩🇪 DE - TROJAN - 722"
+    servername: hk.catxstar.com
+  - name: "v2go - 🇩🇪 DE - TROJAN - 352"
     type: trojan
     server: t21.emnode.top
     port: 8773
@@ -975,7 +928,7 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: t21.emnode.top
-  - name: "v2go - 🇩🇪 DE - TROJAN - 728"
+  - name: "v2go - 🇩🇪 DE - TROJAN - 356"
     type: trojan
     server: t29.emnode.top
     port: 3232
@@ -983,258 +936,325 @@ proxies:
     udp: true
     skip-cert-verify: true
     servername: t29.emnode.top
+  - name: "v2go - 🇫🇷 FR - TROJAN - 404"
+    type: trojan
+    server: ir8.jetpingnet.com
+    port: 2104
+    password: "Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ"
+    udp: true
+    skip-cert-verify: true
+    servername: dl.jetpingnet.com
+  - name: "v2go - 🇨🇳 CN - TROJAN - 410"
+    type: trojan
+    server: tyy129.magiclampcloud.com
+    port: 59443
+    password: "0255972f1b5cc33c6f87fbc561085684"
+    udp: true
+    skip-cert-verify: true
+  - name: "v2go - 🇭🇰 HK - TROJAN - 428"
+    type: trojan
+    server: krhtybay.catcat321.com
+    port: 20061
+    password: "7e70223b-f331-41d5-9313-02b8d2df2885"
+    udp: true
+    skip-cert-verify: true
+    servername: hk.catxstar.com
+  - name: "v2go - 🇺🇸 US - TROJAN - 438"
+    type: trojan
+    server: wwww.qarvian.ir
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    skip-cert-verify: true
+    servername: firefox.com
+  - name: "v2go - 🇬🇧 GB - TROJAN - 461"
+    type: trojan
+    server: panel.jeprost.ir
+    port: 2097
+    password: "11db5e3b2c07473e989a8443d2dcab0e"
+    udp: true
+    skip-cert-verify: true
+    servername: dl.google.com
+  - name: "v2go - 🇩🇪 DE - TROJAN - 470"
+    type: trojan
+    server: ssl-ger.zorfel.ir
+    port: 8443
+    password: "F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J"
+    udp: true
+    skip-cert-verify: true
+    servername: play.google.com
+  - name: "v2go - 🇫🇷 FR - TROJAN - 478"
+    type: trojan
+    server: ipfaast2.kingmna.com
+    port: 443
+    password: "q40A_5jyfqg8X1i__GcNfA"
+    udp: true
+    skip-cert-verify: true
+    servername: office.net
+  - name: "v2go - 🇮🇷 IR - TROJAN - 490"
+    type: trojan
+    server: zula.ir
+    port: 443
+    password: "auto"
+    udp: true
+    skip-cert-verify: true
+    servername: tg.cmliussss.us.kg
 
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ⚡ 自动测速
-      - "v2go - 🇺🇸 US - TROJAN - 17"
-      - "v2go - TROJAN - 29"
-      - "v2go - 🇺🇸 US - TROJAN - 32"
+      - "v2go - TROJAN - 13"
+      - "v2go - 🇺🇸 US - TROJAN - 14"
+      - "v2go - 🇺🇸 US - TROJAN - 16"
+      - "v2go - TROJAN - 50"
       - "v2go - TROJAN - 57"
-      - "v2go - TROJAN - 59"
-      - "v2go - TROJAN - 133"
-      - "v2go - 🇷🇴 RO - TROJAN - 146"
-      - "v2go - 🇱🇺 LU - TROJAN - 147"
-      - "v2go - 🇳🇱 NL - TROJAN - 163"
-      - "v2go - 🇱🇺 LU - TROJAN - 164"
-      - "v2go - 🇱🇺 LU - TROJAN - 166"
-      - "v2go - 🇷🇴 RO - TROJAN - 168"
-      - "v2go - 🇷🇴 RO - TROJAN - 169"
-      - "v2go - 🇺🇸 US - TROJAN - 199"
-      - "v2go - TROJAN - 200"
-      - "v2go - TROJAN - 210"
-      - "v2go - TROJAN - 211"
-      - "v2go - 🇺🇸 US - TROJAN - 212"
+      - "v2go - TROJAN - 152"
+      - "v2go - 🇷🇴 RO - TROJAN - 163"
+      - "v2go - 🇺🇸 US - TROJAN - 168"
+      - "v2go - 🇱🇺 LU - TROJAN - 172"
+      - "v2go - 🇱🇺 LU - TROJAN - 176"
+      - "v2go - 🇳🇱 NL - TROJAN - 177"
+      - "v2go - 🇷🇴 RO - TROJAN - 178"
+      - "v2go - 🇷🇴 RO - TROJAN - 179"
+      - "v2go - 🇱🇺 LU - TROJAN - 182"
+      - "v2go - TROJAN - 191"
+      - "v2go - TROJAN - 193"
+      - "v2go - TROJAN - 195"
+      - "v2go - 🇺🇸 US - TROJAN - 196"
+      - "v2go - 🇺🇸 US - TROJAN - 200"
+      - "v2go - 🇺🇸 US - TROJAN - 201"
+      - "v2go - 🇺🇸 US - TROJAN - 203"
+      - "v2go - 🇺🇸 US - TROJAN - 204"
+      - "v2go - 🇺🇸 US - TROJAN - 208"
+      - "v2go - 🇺🇸 US - TROJAN - 209"
+      - "v2go - 🇺🇸 US - TROJAN - 210"
+      - "v2go - 🇺🇸 US - TROJAN - 211"
       - "v2go - 🇺🇸 US - TROJAN - 213"
       - "v2go - 🇺🇸 US - TROJAN - 214"
-      - "v2go - TROJAN - 215"
-      - "v2go - TROJAN - 216"
+      - "v2go - 🇺🇸 US - TROJAN - 215"
+      - "v2go - 🇫🇷 FR - TROJAN - 216"
+      - "v2go - 🇫🇷 FR - TROJAN - 217"
       - "v2go - TROJAN - 218"
-      - "v2go - 🇺🇸 US - TROJAN - 220"
-      - "v2go - 🇺🇸 US - TROJAN - 221"
-      - "v2go - 🇺🇸 US - TROJAN - 223"
-      - "v2go - 🇺🇸 US - TROJAN - 226"
-      - "v2go - 🇺🇸 US - TROJAN - 227"
+      - "v2go - 🇫🇷 FR - TROJAN - 219"
+      - "v2go - TROJAN - 220"
+      - "v2go - TROJAN - 221"
+      - "v2go - TROJAN - 222"
+      - "v2go - TROJAN - 225"
+      - "v2go - TROJAN - 226"
+      - "v2go - TROJAN - 227"
       - "v2go - 🇺🇸 US - TROJAN - 228"
-      - "v2go - 🇺🇸 US - TROJAN - 233"
-      - "v2go - 🇺🇸 US - TROJAN - 234"
-      - "v2go - 🇺🇸 US - TROJAN - 236"
-      - "v2go - 🇺🇸 US - TROJAN - 237"
-      - "v2go - 🇩🇪 DE - TROJAN - 238"
-      - "v2go - 🇫🇷 FR - TROJAN - 239"
-      - "v2go - 🇫🇷 FR - TROJAN - 240"
-      - "v2go - TROJAN - 241"
+      - "v2go - 🇺🇸 US - TROJAN - 229"
+      - "v2go - 🇩🇪 DE - TROJAN - 231"
+      - "v2go - TROJAN - 232"
+      - "v2go - TROJAN - 233"
+      - "v2go - TROJAN - 234"
+      - "v2go - TROJAN - 236"
+      - "v2go - TROJAN - 237"
+      - "v2go - TROJAN - 238"
+      - "v2go - TROJAN - 239"
+      - "v2go - TROJAN - 240"
+      - "v2go - 🇺🇸 US - TROJAN - 241"
+      - "v2go - TROJAN - 242"
+      - "v2go - 🇺🇸 US - TROJAN - 243"
       - "v2go - TROJAN - 244"
-      - "v2go - 🇺🇸 US - TROJAN - 255"
+      - "v2go - TROJAN - 245"
+      - "v2go - TROJAN - 249"
+      - "v2go - TROJAN - 252"
+      - "v2go - TROJAN - 253"
+      - "v2go - TROJAN - 254"
+      - "v2go - TROJAN - 255"
+      - "v2go - 🇱🇺 LU - TROJAN - 256"
+      - "v2go - 🇺🇸 US - TROJAN - 257"
+      - "v2go - TROJAN - 258"
+      - "v2go - 🇸🇨 SC - TROJAN - 259"
       - "v2go - TROJAN - 260"
-      - "v2go - TROJAN - 261"
-      - "v2go - 🇩🇪 DE - TROJAN - 265"
-      - "v2go - TROJAN - 266"
-      - "v2go - 🇫🇷 FR - TROJAN - 267"
-      - "v2go - 🇦🇺 AU - TROJAN - 268"
+      - "v2go - 🇺🇸 US - TROJAN - 262"
+      - "v2go - 🇳🇱 NL - TROJAN - 263"
+      - "v2go - TROJAN - 264"
+      - "v2go - 🇸🇬 SG - TROJAN - 265"
+      - "v2go - 🇺🇸 US - TROJAN - 266"
+      - "v2go - TROJAN - 267"
+      - "v2go - TROJAN - 268"
+      - "v2go - TROJAN - 269"
       - "v2go - TROJAN - 270"
-      - "v2go - TROJAN - 271"
       - "v2go - TROJAN - 272"
       - "v2go - TROJAN - 273"
       - "v2go - TROJAN - 274"
-      - "v2go - TROJAN - 275"
-      - "v2go - 🇺🇸 US - TROJAN - 276"
-      - "v2go - TROJAN - 277"
-      - "v2go - TROJAN - 278"
-      - "v2go - 🇺🇸 US - TROJAN - 279"
-      - "v2go - 🇩🇪 DE - TROJAN - 280"
       - "v2go - TROJAN - 281"
-      - "v2go - 🇺🇸 US - TROJAN - 282"
-      - "v2go - TROJAN - 283"
-      - "v2go - 🇪🇸 ES - TROJAN - 284"
-      - "v2go - TROJAN - 285"
-      - "v2go - TROJAN - 286"
-      - "v2go - TROJAN - 287"
-      - "v2go - TROJAN - 288"
-      - "v2go - TROJAN - 289"
-      - "v2go - TROJAN - 291"
-      - "v2go - TROJAN - 292"
-      - "v2go - 🇺🇸 US - TROJAN - 293"
-      - "v2go - TROJAN - 294"
+      - "v2go - 🇺🇸 US - TROJAN - 284"
+      - "v2go - 🇫🇷 FR - TROJAN - 285"
+      - "v2go - 🇩🇪 DE - TROJAN - 286"
+      - "v2go - 🇩🇪 DE - TROJAN - 287"
+      - "v2go - 🇺🇸 US - TROJAN - 289"
+      - "v2go - 🇺🇸 US - TROJAN - 290"
+      - "v2go - 🇪🇸 ES - TROJAN - 291"
       - "v2go - 🇺🇸 US - TROJAN - 295"
-      - "v2go - 🇱🇺 LU - TROJAN - 296"
-      - "v2go - 🇸🇨 SC - TROJAN - 297"
-      - "v2go - TROJAN - 298"
-      - "v2go - TROJAN - 300"
-      - "v2go - 🇺🇸 US - TROJAN - 301"
-      - "v2go - 🇳🇱 NL - TROJAN - 302"
-      - "v2go - 🇺🇸 US - TROJAN - 305"
-      - "v2go - 🇺🇸 US - TROJAN - 306"
-      - "v2go - 🇸🇬 SG - TROJAN - 307"
-      - "v2go - TROJAN - 310"
-      - "v2go - TROJAN - 311"
-      - "v2go - TROJAN - 313"
-      - "v2go - TROJAN - 315"
-      - "v2go - TROJAN - 316"
-      - "v2go - 🇫🇷 FR - TROJAN - 318"
-      - "v2go - TROJAN - 330"
-      - "v2go - 🇺🇸 US - TROJAN - 331"
-      - "v2go - 🇺🇸 US - TROJAN - 332"
-      - "v2go - 🇯🇵 JP - TROJAN - 333"
-      - "v2go - 🇹🇷 TR - TROJAN - 337"
-      - "v2go - 🇺🇸 US - TROJAN - 338"
-      - "v2go - 🇩🇪 DE - TROJAN - 339"
-      - "v2go - 🇺🇸 US - TROJAN - 340"
-      - "v2go - 🇺🇸 US - TROJAN - 342"
-      - "v2go - 🇩🇪 DE - TROJAN - 345"
-      - "v2go - TROJAN - 350"
-      - "v2go - 🇲🇽 MX - TROJAN - 351"
-      - "v2go - 🇦🇺 AU - TROJAN - 352"
-      - "v2go - 🇯🇵 JP - TROJAN - 353"
-      - "v2go - 🇭🇰 HK - TROJAN - 354"
+      - "v2go - 🇺🇸 US - TROJAN - 296"
+      - "v2go - TROJAN - 303"
+      - "v2go - 🇺🇸 US - TROJAN - 304"
+      - "v2go - 🇩🇪 DE - TROJAN - 305"
+      - "v2go - 🇹🇷 TR - TROJAN - 306"
+      - "v2go - 🇦🇺 AU - TROJAN - 307"
+      - "v2go - 🇺🇸 US - TROJAN - 308"
+      - "v2go - 🇺🇸 US - TROJAN - 309"
+      - "v2go - 🇩🇪 DE - TROJAN - 310"
+      - "v2go - 🇲🇽 MX - TROJAN - 312"
+      - "v2go - 🇭🇰 HK - TROJAN - 314"
+      - "v2go - 🇫🇷 FR - TROJAN - 316"
+      - "v2go - 🇦🇺 AU - TROJAN - 320"
+      - "v2go - 🇩🇪 DE - TROJAN - 321"
+      - "v2go - 🇯🇵 JP - TROJAN - 324"
+      - "v2go - 🇯🇵 JP - TROJAN - 325"
+      - "v2go - 🇸🇬 SG - TROJAN - 328"
+      - "v2go - 🇱🇻 LV - TROJAN - 329"
+      - "v2go - 🇺🇸 US - TROJAN - 330"
+      - "v2go - 🇬🇧 GB - TROJAN - 334"
+      - "v2go - 🇮🇪 IE - TROJAN - 340"
+      - "v2go - 🇦🇺 AU - TROJAN - 342"
+      - "v2go - 🇭🇰 HK - TROJAN - 343"
+      - "v2go - 🇫🇮 FI - TROJAN - 344"
+      - "v2go - 🇭🇰 HK - TROJAN - 345"
+      - "v2go - 🇺🇸 US - TROJAN - 347"
+      - "v2go - 🇩🇪 DE - TROJAN - 352"
       - "v2go - 🇩🇪 DE - TROJAN - 356"
-      - "v2go - 🇦🇺 AU - TROJAN - 359"
-      - "v2go - 🇭🇰 HK - TROJAN - 361"
-      - "v2go - 🇬🇧 GB - TROJAN - 363"
-      - "v2go - 🇭🇰 HK - TROJAN - 374"
-      - "v2go - 🇭🇰 HK - TROJAN - 375"
-      - "v2go - 🇸🇬 SG - TROJAN - 376"
-      - "v2go - 🇱🇻 LV - TROJAN - 378"
-      - "v2go - 🇺🇸 US - TROJAN - 379"
-      - "v2go - 🇺🇸 US - TROJAN - 392"
-      - "v2go - 🇮🇪 IE - TROJAN - 393"
-      - "v2go - 🇫🇮 FI - TROJAN - 395"
-      - "v2go - 🇫🇷 FR - TROJAN - 441"
-      - "v2go - 🇨🇳 CN - TROJAN - 443"
-      - "v2go - 🇺🇸 US - TROJAN - 450"
-      - "v2go - 🇨🇳 CN - TROJAN - 468"
-      - "v2go - 🇬🇧 GB - TROJAN - 483"
-      - "v2go - 🇮🇷 IR - TROJAN - 516"
-      - "v2go - 🇩🇪 DE - TROJAN - 722"
-      - "v2go - 🇩🇪 DE - TROJAN - 728"
+      - "v2go - 🇫🇷 FR - TROJAN - 404"
+      - "v2go - 🇨🇳 CN - TROJAN - 410"
+      - "v2go - 🇭🇰 HK - TROJAN - 428"
+      - "v2go - 🇺🇸 US - TROJAN - 438"
+      - "v2go - 🇬🇧 GB - TROJAN - 461"
+      - "v2go - 🇩🇪 DE - TROJAN - 470"
+      - "v2go - 🇫🇷 FR - TROJAN - 478"
+      - "v2go - 🇮🇷 IR - TROJAN - 490"
   - name: ⚡ 自动测速
     type: url-test
     url: http://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "v2go - 🇺🇸 US - TROJAN - 17"
-      - "v2go - TROJAN - 29"
-      - "v2go - 🇺🇸 US - TROJAN - 32"
+      - "v2go - TROJAN - 13"
+      - "v2go - 🇺🇸 US - TROJAN - 14"
+      - "v2go - 🇺🇸 US - TROJAN - 16"
+      - "v2go - TROJAN - 50"
       - "v2go - TROJAN - 57"
-      - "v2go - TROJAN - 59"
-      - "v2go - TROJAN - 133"
-      - "v2go - 🇷🇴 RO - TROJAN - 146"
-      - "v2go - 🇱🇺 LU - TROJAN - 147"
-      - "v2go - 🇳🇱 NL - TROJAN - 163"
-      - "v2go - 🇱🇺 LU - TROJAN - 164"
-      - "v2go - 🇱🇺 LU - TROJAN - 166"
-      - "v2go - 🇷🇴 RO - TROJAN - 168"
-      - "v2go - 🇷🇴 RO - TROJAN - 169"
-      - "v2go - 🇺🇸 US - TROJAN - 199"
-      - "v2go - TROJAN - 200"
-      - "v2go - TROJAN - 210"
-      - "v2go - TROJAN - 211"
-      - "v2go - 🇺🇸 US - TROJAN - 212"
+      - "v2go - TROJAN - 152"
+      - "v2go - 🇷🇴 RO - TROJAN - 163"
+      - "v2go - 🇺🇸 US - TROJAN - 168"
+      - "v2go - 🇱🇺 LU - TROJAN - 172"
+      - "v2go - 🇱🇺 LU - TROJAN - 176"
+      - "v2go - 🇳🇱 NL - TROJAN - 177"
+      - "v2go - 🇷🇴 RO - TROJAN - 178"
+      - "v2go - 🇷🇴 RO - TROJAN - 179"
+      - "v2go - 🇱🇺 LU - TROJAN - 182"
+      - "v2go - TROJAN - 191"
+      - "v2go - TROJAN - 193"
+      - "v2go - TROJAN - 195"
+      - "v2go - 🇺🇸 US - TROJAN - 196"
+      - "v2go - 🇺🇸 US - TROJAN - 200"
+      - "v2go - 🇺🇸 US - TROJAN - 201"
+      - "v2go - 🇺🇸 US - TROJAN - 203"
+      - "v2go - 🇺🇸 US - TROJAN - 204"
+      - "v2go - 🇺🇸 US - TROJAN - 208"
+      - "v2go - 🇺🇸 US - TROJAN - 209"
+      - "v2go - 🇺🇸 US - TROJAN - 210"
+      - "v2go - 🇺🇸 US - TROJAN - 211"
       - "v2go - 🇺🇸 US - TROJAN - 213"
       - "v2go - 🇺🇸 US - TROJAN - 214"
-      - "v2go - TROJAN - 215"
-      - "v2go - TROJAN - 216"
+      - "v2go - 🇺🇸 US - TROJAN - 215"
+      - "v2go - 🇫🇷 FR - TROJAN - 216"
+      - "v2go - 🇫🇷 FR - TROJAN - 217"
       - "v2go - TROJAN - 218"
-      - "v2go - 🇺🇸 US - TROJAN - 220"
-      - "v2go - 🇺🇸 US - TROJAN - 221"
-      - "v2go - 🇺🇸 US - TROJAN - 223"
-      - "v2go - 🇺🇸 US - TROJAN - 226"
-      - "v2go - 🇺🇸 US - TROJAN - 227"
+      - "v2go - 🇫🇷 FR - TROJAN - 219"
+      - "v2go - TROJAN - 220"
+      - "v2go - TROJAN - 221"
+      - "v2go - TROJAN - 222"
+      - "v2go - TROJAN - 225"
+      - "v2go - TROJAN - 226"
+      - "v2go - TROJAN - 227"
       - "v2go - 🇺🇸 US - TROJAN - 228"
-      - "v2go - 🇺🇸 US - TROJAN - 233"
-      - "v2go - 🇺🇸 US - TROJAN - 234"
-      - "v2go - 🇺🇸 US - TROJAN - 236"
-      - "v2go - 🇺🇸 US - TROJAN - 237"
-      - "v2go - 🇩🇪 DE - TROJAN - 238"
-      - "v2go - 🇫🇷 FR - TROJAN - 239"
-      - "v2go - 🇫🇷 FR - TROJAN - 240"
-      - "v2go - TROJAN - 241"
+      - "v2go - 🇺🇸 US - TROJAN - 229"
+      - "v2go - 🇩🇪 DE - TROJAN - 231"
+      - "v2go - TROJAN - 232"
+      - "v2go - TROJAN - 233"
+      - "v2go - TROJAN - 234"
+      - "v2go - TROJAN - 236"
+      - "v2go - TROJAN - 237"
+      - "v2go - TROJAN - 238"
+      - "v2go - TROJAN - 239"
+      - "v2go - TROJAN - 240"
+      - "v2go - 🇺🇸 US - TROJAN - 241"
+      - "v2go - TROJAN - 242"
+      - "v2go - 🇺🇸 US - TROJAN - 243"
       - "v2go - TROJAN - 244"
-      - "v2go - 🇺🇸 US - TROJAN - 255"
+      - "v2go - TROJAN - 245"
+      - "v2go - TROJAN - 249"
+      - "v2go - TROJAN - 252"
+      - "v2go - TROJAN - 253"
+      - "v2go - TROJAN - 254"
+      - "v2go - TROJAN - 255"
+      - "v2go - 🇱🇺 LU - TROJAN - 256"
+      - "v2go - 🇺🇸 US - TROJAN - 257"
+      - "v2go - TROJAN - 258"
+      - "v2go - 🇸🇨 SC - TROJAN - 259"
       - "v2go - TROJAN - 260"
-      - "v2go - TROJAN - 261"
-      - "v2go - 🇩🇪 DE - TROJAN - 265"
-      - "v2go - TROJAN - 266"
-      - "v2go - 🇫🇷 FR - TROJAN - 267"
-      - "v2go - 🇦🇺 AU - TROJAN - 268"
+      - "v2go - 🇺🇸 US - TROJAN - 262"
+      - "v2go - 🇳🇱 NL - TROJAN - 263"
+      - "v2go - TROJAN - 264"
+      - "v2go - 🇸🇬 SG - TROJAN - 265"
+      - "v2go - 🇺🇸 US - TROJAN - 266"
+      - "v2go - TROJAN - 267"
+      - "v2go - TROJAN - 268"
+      - "v2go - TROJAN - 269"
       - "v2go - TROJAN - 270"
-      - "v2go - TROJAN - 271"
       - "v2go - TROJAN - 272"
       - "v2go - TROJAN - 273"
       - "v2go - TROJAN - 274"
-      - "v2go - TROJAN - 275"
-      - "v2go - 🇺🇸 US - TROJAN - 276"
-      - "v2go - TROJAN - 277"
-      - "v2go - TROJAN - 278"
-      - "v2go - 🇺🇸 US - TROJAN - 279"
-      - "v2go - 🇩🇪 DE - TROJAN - 280"
       - "v2go - TROJAN - 281"
-      - "v2go - 🇺🇸 US - TROJAN - 282"
-      - "v2go - TROJAN - 283"
-      - "v2go - 🇪🇸 ES - TROJAN - 284"
-      - "v2go - TROJAN - 285"
-      - "v2go - TROJAN - 286"
-      - "v2go - TROJAN - 287"
-      - "v2go - TROJAN - 288"
-      - "v2go - TROJAN - 289"
-      - "v2go - TROJAN - 291"
-      - "v2go - TROJAN - 292"
-      - "v2go - 🇺🇸 US - TROJAN - 293"
-      - "v2go - TROJAN - 294"
+      - "v2go - 🇺🇸 US - TROJAN - 284"
+      - "v2go - 🇫🇷 FR - TROJAN - 285"
+      - "v2go - 🇩🇪 DE - TROJAN - 286"
+      - "v2go - 🇩🇪 DE - TROJAN - 287"
+      - "v2go - 🇺🇸 US - TROJAN - 289"
+      - "v2go - 🇺🇸 US - TROJAN - 290"
+      - "v2go - 🇪🇸 ES - TROJAN - 291"
       - "v2go - 🇺🇸 US - TROJAN - 295"
-      - "v2go - 🇱🇺 LU - TROJAN - 296"
-      - "v2go - 🇸🇨 SC - TROJAN - 297"
-      - "v2go - TROJAN - 298"
-      - "v2go - TROJAN - 300"
-      - "v2go - 🇺🇸 US - TROJAN - 301"
-      - "v2go - 🇳🇱 NL - TROJAN - 302"
-      - "v2go - 🇺🇸 US - TROJAN - 305"
-      - "v2go - 🇺🇸 US - TROJAN - 306"
-      - "v2go - 🇸🇬 SG - TROJAN - 307"
-      - "v2go - TROJAN - 310"
-      - "v2go - TROJAN - 311"
-      - "v2go - TROJAN - 313"
-      - "v2go - TROJAN - 315"
-      - "v2go - TROJAN - 316"
-      - "v2go - 🇫🇷 FR - TROJAN - 318"
-      - "v2go - TROJAN - 330"
-      - "v2go - 🇺🇸 US - TROJAN - 331"
-      - "v2go - 🇺🇸 US - TROJAN - 332"
-      - "v2go - 🇯🇵 JP - TROJAN - 333"
-      - "v2go - 🇹🇷 TR - TROJAN - 337"
-      - "v2go - 🇺🇸 US - TROJAN - 338"
-      - "v2go - 🇩🇪 DE - TROJAN - 339"
-      - "v2go - 🇺🇸 US - TROJAN - 340"
-      - "v2go - 🇺🇸 US - TROJAN - 342"
-      - "v2go - 🇩🇪 DE - TROJAN - 345"
-      - "v2go - TROJAN - 350"
-      - "v2go - 🇲🇽 MX - TROJAN - 351"
-      - "v2go - 🇦🇺 AU - TROJAN - 352"
-      - "v2go - 🇯🇵 JP - TROJAN - 353"
-      - "v2go - 🇭🇰 HK - TROJAN - 354"
+      - "v2go - 🇺🇸 US - TROJAN - 296"
+      - "v2go - TROJAN - 303"
+      - "v2go - 🇺🇸 US - TROJAN - 304"
+      - "v2go - 🇩🇪 DE - TROJAN - 305"
+      - "v2go - 🇹🇷 TR - TROJAN - 306"
+      - "v2go - 🇦🇺 AU - TROJAN - 307"
+      - "v2go - 🇺🇸 US - TROJAN - 308"
+      - "v2go - 🇺🇸 US - TROJAN - 309"
+      - "v2go - 🇩🇪 DE - TROJAN - 310"
+      - "v2go - 🇲🇽 MX - TROJAN - 312"
+      - "v2go - 🇭🇰 HK - TROJAN - 314"
+      - "v2go - 🇫🇷 FR - TROJAN - 316"
+      - "v2go - 🇦🇺 AU - TROJAN - 320"
+      - "v2go - 🇩🇪 DE - TROJAN - 321"
+      - "v2go - 🇯🇵 JP - TROJAN - 324"
+      - "v2go - 🇯🇵 JP - TROJAN - 325"
+      - "v2go - 🇸🇬 SG - TROJAN - 328"
+      - "v2go - 🇱🇻 LV - TROJAN - 329"
+      - "v2go - 🇺🇸 US - TROJAN - 330"
+      - "v2go - 🇬🇧 GB - TROJAN - 334"
+      - "v2go - 🇮🇪 IE - TROJAN - 340"
+      - "v2go - 🇦🇺 AU - TROJAN - 342"
+      - "v2go - 🇭🇰 HK - TROJAN - 343"
+      - "v2go - 🇫🇮 FI - TROJAN - 344"
+      - "v2go - 🇭🇰 HK - TROJAN - 345"
+      - "v2go - 🇺🇸 US - TROJAN - 347"
+      - "v2go - 🇩🇪 DE - TROJAN - 352"
       - "v2go - 🇩🇪 DE - TROJAN - 356"
-      - "v2go - 🇦🇺 AU - TROJAN - 359"
-      - "v2go - 🇭🇰 HK - TROJAN - 361"
-      - "v2go - 🇬🇧 GB - TROJAN - 363"
-      - "v2go - 🇭🇰 HK - TROJAN - 374"
-      - "v2go - 🇭🇰 HK - TROJAN - 375"
-      - "v2go - 🇸🇬 SG - TROJAN - 376"
-      - "v2go - 🇱🇻 LV - TROJAN - 378"
-      - "v2go - 🇺🇸 US - TROJAN - 379"
-      - "v2go - 🇺🇸 US - TROJAN - 392"
-      - "v2go - 🇮🇪 IE - TROJAN - 393"
-      - "v2go - 🇫🇮 FI - TROJAN - 395"
-      - "v2go - 🇫🇷 FR - TROJAN - 441"
-      - "v2go - 🇨🇳 CN - TROJAN - 443"
-      - "v2go - 🇺🇸 US - TROJAN - 450"
-      - "v2go - 🇨🇳 CN - TROJAN - 468"
-      - "v2go - 🇬🇧 GB - TROJAN - 483"
-      - "v2go - 🇮🇷 IR - TROJAN - 516"
-      - "v2go - 🇩🇪 DE - TROJAN - 722"
-      - "v2go - 🇩🇪 DE - TROJAN - 728"
+      - "v2go - 🇫🇷 FR - TROJAN - 404"
+      - "v2go - 🇨🇳 CN - TROJAN - 410"
+      - "v2go - 🇭🇰 HK - TROJAN - 428"
+      - "v2go - 🇺🇸 US - TROJAN - 438"
+      - "v2go - 🇬🇧 GB - TROJAN - 461"
+      - "v2go - 🇩🇪 DE - TROJAN - 470"
+      - "v2go - 🇫🇷 FR - TROJAN - 478"
+      - "v2go - 🇮🇷 IR - TROJAN - 490"
 
 rules:
   - DOMAIN-SUFFIX,google.com,🚀 节点选择
